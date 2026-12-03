@@ -1,0 +1,13 @@
+=== WORKSPACE PERMISSIONS ===
+total 24
+drwxrwxr-x 3 faydemir faydemir 4096 Dec  3 09:58 .
+drwxrwxr-x 4 faydemir faydemir 4096 Dec  3 10:04 ..
+-rw------- 1 faydemir faydemir  150 Dec  3 09:58 .secrets.env
+-rwxr-xr-x 1 faydemir faydemir   88 Dec  3 09:58 deploy.sh
+drwxr-xr-x 2 faydemir faydemir 4096 Dec  3 09:58 locked_dir
+-rw-r--r-- 1 faydemir faydemir  142 Dec  3 10:04 readonly_note.txt
+=== WEB ROOT PERMISSIONS ===
+total 12
+drwxr-xr-x 2 faydemir faydemir 4096 Dec  3 10:20 .
+drwxr-xr-x 4 root     root     4096 Dec  3 10:15 ..
+-rw-r--r-- 1 faydemir faydemir  268 Dec  3 10:20 index.html
